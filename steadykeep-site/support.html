@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help | SteadyKeep</title>
+<meta name="description" content="Getting started, adding people, notifications, location and deleting your account.">
+<link rel="canonical" href="https://mattsparks77.github.io/steadykeep-site/support.html">
+<meta property="og:title" content="Help | SteadyKeep">
+<meta property="og:description" content="Getting started, adding people, notifications, location and deleting your account.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mattsparks77.github.io/steadykeep-site/support.html">
+<meta property="og:image" content="https://mattsparks77.github.io/steadykeep-site/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="favicon.png" alt="" width="38" height="38">SteadyKeep</a>
+  <nav aria-label="Main"><a href="support.html" aria-current=page>Help</a><a href="/steadykeep/">Sign in</a></nav>
+</div></header>
+<main class="wrap page">
+  <h1>Help</h1>
+  <p>Questions, bugs or ideas: email <a href="mailto:mattasparks27@gmail.com">mattasparks27@gmail.com</a>. Please don’t include passwords or tenants’ personal details.</p>
+
+  <h2>Getting started</h2>
+  <details><summary>How do I start?</summary><p>Choose <strong>First time</strong> on the sign-in screen and create a password. If you’re setting up your own properties, choose <strong>Create a separate workspace</strong>. Then add your first property, or choose <strong>Explore with sample data</strong> to look around first.</p></details>
+  <details><summary>I’m joining a team but I don’t see its workspace</summary><p>Sign in with the exact email address your team added, then choose <strong>Check again</strong>. If it still doesn’t appear, ask your owner or project lead to check the email they saved for you.</p></details>
+  <details><summary>How do I add people?</summary><p>Tap the profile icon at the top of Today, then <strong>People</strong> (owners see <strong>Property managers</strong>). Save their sign-in email and choose <strong>Email invite</strong>. Your email app opens with the message ready to review and send. Add maintenance staff under <strong>Maintenance team</strong>. They don’t need a login to be given jobs.</p></details>
+  <details><summary>What do the roles mean?</summary><p>The <strong>project lead</strong> runs the workspace and adds people. An <strong>owner</strong> approves spending and checks finished work. A <strong>property manager</strong> creates, plans and checks jobs. <strong>Maintenance</strong> sees their own jobs and marks them done.</p></details>
+
+  <h2>Everyday work</h2>
+  <details><summary>Upkeep that repeats</summary><p>Open a property and add an upkeep item, such as changing HVAC filters every three months. A job appears ahead of the due date, and finishing it schedules the next one. To change dates, skip one or pause, open <strong>Repeating</strong> from your profile menu.</p></details>
+  <details><summary>Walk Throughs</summary><p>Open a property and choose <strong>Walk Through</strong>. Mark each item OK, Flag or Skip. Anything you flag becomes a job.</p></details>
+  <details><summary>Spending approvals</summary><p>When a job’s quote is over your workspace’s approval limit, an owner or project lead is asked to approve it. They can also change the limit.</p></details>
+  <details><summary>Working without a signal</summary><p>In the phone app, new jobs, notes, photos and checklist ticks are saved on your phone and marked as waiting to send. They go out when you’re back online. Approvals and changes to people need a connection.</p></details>
+  <details><summary>Notifications and quiet hours</summary><p>Open your profile menu, tap your name to open Settings, and turn on <strong>Push notifications</strong>. With quiet hours on, anything that arrives in that time waits until they end. If notifications are blocked, allow them for SteadyKeep in your phone’s settings.</p></details>
+  <details><summary>How is my location used?</summary><p>Only while the app is open, to show which property you’re at and to record your route on a Walk Through. You can switch it off in Settings under <strong>Use my location</strong>. The <a href="privacy.html">privacy policy</a> has the details.</p></details>
+
+  <h2>Setup files</h2>
+  <p>A setup file adds properties, units, people, upkeep and starter jobs in one go. Project leads can export and import them from the workspace row at the bottom of the profile menu. Importing only adds, and anything that already exists is skipped.</p>
+  <details><summary>See an example file</summary>
+<pre><code>{
+  "aptasks": 1,
+  "workspace": { "name": "Rivera Rentals", "approvalLimit": 500 },
+  "properties": [
+    { "name": "Maple Court", "short": "Maple", "units": "1-8, Laundry" }
+  ],
+  "people": [
+    { "name": "Sam Rivera", "email": "sam@example.com", "role": "worker", "properties": ["Maple"] }
+  ],
+  "upkeep": [
+    { "property": "Maple", "title": "Change HVAC filters", "every": 3, "unit": "month", "scope": "all_units", "dueInDays": 7 }
+  ],
+  "tasks": [
+    { "title": "Fix the gate latch", "property": "Maple", "dueInDays": 3, "assignee": "Sam Rivera" }
+  ]
+}</code></pre></details>
+
+  <h2>Your account</h2>
+  <details><summary>I forgot my password</summary><p>On the sign-in screen, enter your email and tap <strong>Forgot password? Email me a sign-in link</strong>.</p></details>
+  <details><summary>How do I delete my account?</summary><p>Open your profile menu, tap your name to open Settings, and choose <strong>Delete my account</strong>. Type DELETE to confirm. If you’re the only person in your workspace with a login, the workspace is deleted too. If others use it and you’re its only project lead, make someone else project lead first. The <a href="privacy.html">privacy policy</a> explains what is removed.</p></details>
+</main>
+<footer class="foot"><div class="wrap">
+  <a href="./">Home</a><a href="support.html">Help</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a>
+  <p>© 2026 Matthew Sparks</p>
+</div></footer>
+</body>
+</html>

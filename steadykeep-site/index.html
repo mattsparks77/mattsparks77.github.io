@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SteadyKeep: property upkeep, shared</title>
+<meta name="description" content="Repairs, recurring upkeep and property visits in one shared list for small landlords and their teams.">
+<link rel="canonical" href="https://mattsparks77.github.io/steadykeep-site/">
+<meta property="og:title" content="SteadyKeep: property upkeep, shared">
+<meta property="og:description" content="Repairs, recurring upkeep and property visits in one shared list for small landlords and their teams.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mattsparks77.github.io/steadykeep-site/">
+<meta property="og:image" content="https://mattsparks77.github.io/steadykeep-site/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="favicon.png" alt="" width="38" height="38">SteadyKeep</a>
+  <nav aria-label="Main"><a href="support.html">Help</a><a href="/steadykeep/">Sign in</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div class="pitch">
+    <h1>Know what’s happening in every unit</h1>
+    <p>SteadyKeep puts repairs, recurring upkeep and property visits in one shared list for small landlords, their managers and the people who do the work.</p>
+    <a class="button" href="/steadykeep/">Open SteadyKeep on the web</a>
+    <p class="small">The iPhone app is on its way to the App Store.</p>
+  </div>
+  <div class="building">
+    <div class="units" role="group" aria-label="Example building. Choose a unit to see its job.">
+      <button type="button" class="unit" data-unit="401" data-stage="4" data-job="Replace the smoke detector" aria-label="Unit 401: Replace the smoke detector. Verified." aria-pressed="false">401<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.700 4.700L19 7.500"/></svg></button>
+      <button type="button" class="unit" data-unit="402" aria-label="Unit 402: nothing open." aria-pressed="false">402</button>
+      <button type="button" class="unit" data-unit="403" data-stage="0" data-job="Fix the leaking kitchen faucet" aria-label="Unit 403: Fix the leaking kitchen faucet. Needs planning." aria-pressed="true">403<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4.5M12 16v.01"/></svg></button>
+      <button type="button" class="unit" data-unit="301" aria-label="Unit 301: nothing open." aria-pressed="false">301</button>
+      <button type="button" class="unit" data-unit="302" data-stage="1" data-job="Change the HVAC filter" aria-label="Unit 302: Change the HVAC filter. Scheduled." aria-pressed="false">302<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg></button>
+      <button type="button" class="unit" data-unit="303" data-stage="4" data-job="Rehang the bathroom door" aria-label="Unit 303: Rehang the bathroom door. Verified." aria-pressed="false">303<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.700 4.700L19 7.500"/></svg></button>
+      <button type="button" class="unit" data-unit="201" data-stage="2" data-job="Patch and paint the bedroom wall" aria-label="Unit 201: Patch and paint the bedroom wall. Being worked on." aria-pressed="false">201<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></button>
+      <button type="button" class="unit" data-unit="202" aria-label="Unit 202: nothing open." aria-pressed="false">202</button>
+      <button type="button" class="unit" data-unit="203" data-stage="3" data-job="Swap the hallway light" aria-label="Unit 203: Swap the hallway light. Ready for a check." aria-pressed="false">203<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="2.600"/></svg></button>
+      <button type="button" class="unit" data-unit="101" data-stage="4" data-job="Clear the slow shower drain" aria-label="Unit 101: Clear the slow shower drain. Verified." aria-pressed="false">101<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.700 4.700L19 7.500"/></svg></button>
+      <button type="button" class="unit" data-unit="102" data-stage="1" data-job="Reseal the window frame" aria-label="Unit 102: Reseal the window frame. Scheduled." aria-pressed="false">102<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg></button>
+      <button type="button" class="unit" data-unit="103" aria-label="Unit 103: nothing open." aria-pressed="false">103</button>
+    </div>
+    <div class="lobby">
+      <div aria-live="polite"><h2 id="job">Fix the leaking kitchen faucet</h2><p id="status">Unit 403 needs planning. No one is on it yet.</p></div>
+      <button type="button" class="button" id="step" hidden>Schedule Sam for Thursday</button>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Every job moves the same way</h2>
+  <p class="lead">One color and one word tell you where a job stands, on every screen.</p>
+  <ol class="stages">
+    <li><span class="dot" data-stage="0"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4.5M12 16v.01"/></svg></span><h3>Needs planning</h3><p>Something was reported. It waits here until it has a person and a day.</p></li>
+    <li><span class="dot" data-stage="1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg></span><h3>Scheduled</h3><p>It’s on someone’s week, next to the other jobs at that property.</p></li>
+    <li><span class="dot" data-stage="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><h3>Being worked on</h3><p>Steps and photos get ticked off on site. Anyone can see where it stands.</p></li>
+    <li><span class="dot" data-stage="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="2.600"/></svg></span><h3>Ready for a check</h3><p>The work is reported done. A manager or owner takes a look.</p></li>
+    <li><span class="dot" data-stage="4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.700 4.700L19 7.500"/></svg></span><h3>Verified</h3><p>Checked and closed, with its photos and notes kept in the unit’s history.</p></li>
+  </ol>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Each person sees what they need</h2>
+  <div class="roles">
+    <div><h3>If you own the buildings</h3><p>See what needs your attention, approve quotes over the limit you set, and share a weekly report of what was done at each property.</p></div>
+    <div><h3>If you manage them</h3><p>Plan the week by person and property, assign jobs, and check finished work. Print the list for anyone who’d rather work from paper, and report jobs for them.</p></div>
+    <div><h3>If you do the work</h3><p>Open the app to your own jobs, with the unit, the steps and the paint color already there. Take a photo and mark it done.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>The jobs that are easy to forget</h2>
+  <dl class="more">
+    <div><dt>Upkeep that comes back</dt><dd>Filters, gutters, smoke detectors. Set how often, and the job appears ahead of its due date.</dd></div>
+    <div><dt>Walk Throughs</dt><dd>Go around a property with a checklist. Flag what you find, add a photo, and it becomes a job.</dd></div>
+    <div><dt>Quotes and approvals</dt><dd>Keep bids with the job. Anything over your limit waits for an owner’s OK.</dd></div>
+    <div><dt>Details for each property</dt><dd>Paint colors, filter sizes and fixtures, saved where the next person will look.</dd></div>
+    <div><dt>Basements and dead spots</dt><dd>On the phone, jobs, notes and photos save without a signal and send when you’re back online.</dd></div>
+    <div><dt>Private to your team</dt><dd>Only people you add can see your workspace. No ads and no tracking.</dd></div>
+  </dl>
+</div></section>
+
+<section class="start"><div class="wrap">
+  <div><h2>Try it with a made-up building</h2><p>Create a workspace, load the sample properties and look around. You can remove them whenever you’re ready to add your own.</p></div>
+  <a class="button" href="/steadykeep/">Open SteadyKeep on the web</a>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <a href="./">Home</a><a href="support.html">Help</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a>
+  <p>© 2026 Matthew Sparks</p>
+</div></footer>
+<script>
+(function () {
+  var icons = ["<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 8v4.5M12 16v.01\"/></svg>", "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"4\" y=\"5.5\" width=\"16\" height=\"14.5\" rx=\"2.5\"/><path d=\"M4 10.5h16M8.5 3.5v4M15.5 3.5v4\"/></svg>", "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z\"/></svg>", "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M2.5 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z\"/><circle cx=\"12\" cy=\"12\" r=\"2.600\"/></svg>", "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m5 12.500 4.700 4.700L19 7.500\"/></svg>"];
+  var names = ["Needs planning", "Scheduled", "Being worked on", "Ready for a check", "Verified"];
+  var says = ['needs planning. No one is on it yet.', 'is scheduled. Sam is coming on Thursday.', 'is being worked on. Sam is there now.',
+    'is ready for a check. Sam finished and added a photo.', 'is verified. Sam did the work and Dana checked it.'];
+  var acts = ['Schedule Sam for Thursday', 'Start the work', 'Report it done', 'Verify the work', 'See the next open job'];
+  var units = [].slice.call(document.querySelectorAll('.unit'));
+  var first = units.map(function (u) { return u.dataset.stage; });
+  var job = document.getElementById('job'), status = document.getElementById('status'), step = document.getElementById('step');
+  var now = units[2];
+  var isOpen = function (u) { return u.dataset.stage && u.dataset.stage !== '4'; };
+  function show(u) {
+    now = u;
+    units.forEach(function (x) { x.setAttribute('aria-pressed', String(x === u)); });
+    var s = u.dataset.stage, n = u.dataset.unit;
+    if (!units.some(isOpen)) {
+      job.textContent = 'Everything taken care of';
+      status.textContent = 'Every job in the building has been done and checked.';
+      step.textContent = 'Start over';
+    } else if (!s) {
+      job.textContent = 'Nothing open in unit ' + n;
+      status.textContent = 'Past work and saved details are still here when you need them.';
+      step.textContent = acts[4];
+    } else {
+      job.textContent = u.dataset.job;
+      status.textContent = 'Unit ' + n + ' ' + says[s];
+      step.textContent = acts[s];
+    }
+  }
+  function set(u, s) {
+    u.dataset.stage = s;
+    u.innerHTML = u.dataset.unit + icons[s];
+    u.setAttribute('aria-label', 'Unit ' + u.dataset.unit + ': ' + u.dataset.job + '. ' + names[s] + '.');
+  }
+  units.forEach(function (u) { u.addEventListener('click', function () { show(u); }); });
+  step.addEventListener('click', function () {
+    if (!units.some(isOpen)) {
+      units.forEach(function (u, i) { if (first[i]) set(u, first[i]); });
+      return show(units[2]);
+    }
+    if (isOpen(now)) { set(now, +now.dataset.stage + 1); return show(now); }
+    show(units.filter(isOpen)[0]);
+  });
+  step.hidden = false;
+})();
+</script>
+</body>
+</html>
